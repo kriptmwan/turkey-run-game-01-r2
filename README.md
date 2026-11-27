@@ -1,8 +1,8 @@
 # The Great Turkey Caper
 
-[![make.fun](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![rank](https://make.fun/badge/kriptmwan/turkey-run-game-01-r2/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![reward](https://make.fun/badge/kriptmwan/turkey-run-game-01-r2/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/kriptmwan/turkey-run-game-01-r2/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/kriptmwan/turkey-run-game-01-r2/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A stealth-chase turkey escape game for the [make.fun turkey escape game bounty](https://make.fun/bounty/turkey-run-game-01). The turkey is not running on rails — it sneaks, hides, lures and dashes through the farmyard, the barn and the kitchen, outwitting a farmer who patrols, gets suspicious, searches and chases, to grab the key and slip out the exit door before becoming Thanksgiving dinner.
 
