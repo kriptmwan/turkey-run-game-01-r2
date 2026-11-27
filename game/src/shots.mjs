@@ -47,8 +47,9 @@ export function stageShot(s, name) {
     // Farmer mid-chase, knife raised, vision cone red.
     s.farmer.x = 700; s.farmer.facing = 1; s.farmer.state = 'chase';
     s.farmer.suspicion = 100; s.farmer.vx = 385;
-    // A falling knife telegraphs right over the turkey's path.
-    s.hazards.knives.push({ x: 1080, y: -40, vy: 0, state: 'telegraph', t: 0.5, stuck: 0 });
+    // A falling carving knife mid-air: the blade itself must be visible, not
+    // just its telegraph (both lane evals flagged knife visibility).
+    s.hazards.knives.push({ x: 1080, y: 280, vy: 500, state: 'falling', t: 0, stuck: 0 });
     s.popups.push({ x: 980, y: GROUND_Y - 110, text: 'DASH!', t: 1.0, color: '#7dff8a' });
     return;
   }

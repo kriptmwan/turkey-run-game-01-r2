@@ -206,9 +206,11 @@ function drawKnives(ctx, s) {
         ctx.beginPath(); ctx.moveTo(k.x - 12, 96); ctx.lineTo(k.x + 12, 120); ctx.stroke();
       }
     } else {
-      // Blade + handle.
+      // Blade + handle. Falling blades are drawn larger so the hazard reads
+      // clearly mid-air (both Gate 2 lane evals flagged knife visibility).
       ctx.save();
       ctx.translate(k.x, k.y);
+      if (k.state === 'falling') ctx.scale(1.6, 1.6);
       ctx.rotate(0.12);
       ctx.fillStyle = '#dfe6ea';
       ctx.beginPath(); ctx.moveTo(-7, -34); ctx.lineTo(7, -34);
